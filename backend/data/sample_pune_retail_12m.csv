@@ -1,0 +1,767 @@
+date,day,type,category,amount,counterparty,status,is_fixed_due,notes
+2026-01-01,-365,inflow,POS Retail Sales,25008.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-01-01,-365,outflow,Store OpEx,13930.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-02,-364,inflow,POS Retail Sales,28846.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-01-02,-364,outflow,Store OpEx,14950.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-03,-363,inflow,POS Retail Sales,36906.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-01-03,-363,outflow,Store OpEx,13266.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-04,-362,inflow,POS Retail Sales,36138.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-01-04,-362,outflow,Store OpEx,14353.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-05,-361,inflow,POS Retail Sales,23316.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-01-05,-361,outflow,Store OpEx,14123.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-06,-360,inflow,POS Retail Sales,20874.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-01-06,-360,outflow,Store OpEx,15078.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-07,-359,inflow,POS Retail Sales,22853.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-01-07,-359,outflow,Store OpEx,14145.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-08,-358,inflow,POS Retail Sales,21318.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-01-08,-358,outflow,Store OpEx,13130.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-09,-357,inflow,POS Retail Sales,26477.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-01-09,-357,outflow,Store OpEx,15529.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-10,-356,inflow,POS Retail Sales,33359.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-01-10,-356,outflow,Store OpEx,14587.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-10,-356,outflow,Staff Salaries,180000.0,Store Team Payroll,actual,True,Monthly payroll cycle
+2026-01-10,-356,outflow,Supplier Invoice,120000.0,Mahalaxmi FMCG Distributors,actual,True,Monthly distributor settlement
+2026-01-11,-355,inflow,POS Retail Sales,32811.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-01-11,-355,outflow,Store OpEx,13226.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-12,-354,inflow,POS Retail Sales,20686.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-01-12,-354,outflow,Store OpEx,14479.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-13,-353,inflow,POS Retail Sales,22107.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-01-13,-353,outflow,Store OpEx,13744.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-14,-352,inflow,POS Retail Sales,22432.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-01-14,-352,outflow,Store OpEx,14276.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-15,-351,inflow,POS Retail Sales,24142.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-01-15,-351,outflow,Store OpEx,13036.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-16,-350,inflow,POS Retail Sales,27157.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-01-16,-350,outflow,Store OpEx,12844.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-17,-349,inflow,POS Retail Sales,28696.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-01-17,-349,outflow,Store OpEx,14111.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-18,-348,inflow,POS Retail Sales,30328.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-01-18,-348,outflow,Store OpEx,15439.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-19,-347,inflow,POS Retail Sales,22525.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-01-19,-347,outflow,Store OpEx,12855.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-20,-346,inflow,POS Retail Sales,22138.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-01-20,-346,outflow,Store OpEx,13020.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-21,-345,inflow,POS Retail Sales,21682.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-01-21,-345,outflow,Store OpEx,13761.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-22,-344,inflow,POS Retail Sales,23027.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-01-22,-344,outflow,Store OpEx,14872.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-23,-343,inflow,POS Retail Sales,27383.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-01-23,-343,outflow,Store OpEx,14615.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-24,-342,inflow,POS Retail Sales,34709.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-01-24,-342,outflow,Store OpEx,15143.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-25,-341,inflow,POS Retail Sales,30970.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-01-25,-341,outflow,Store OpEx,13925.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-26,-340,inflow,POS Retail Sales,20564.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-01-26,-340,outflow,Store OpEx,14487.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-27,-339,inflow,POS Retail Sales,20242.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-01-27,-339,outflow,Store OpEx,16191.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-28,-338,inflow,POS Retail Sales,20446.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-01-28,-338,outflow,Store OpEx,12996.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-29,-337,inflow,POS Retail Sales,24291.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-01-29,-337,outflow,Store OpEx,15445.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-30,-336,inflow,POS Retail Sales,27244.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-01-30,-336,outflow,Store OpEx,15077.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-01-31,-335,inflow,POS Retail Sales,36234.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-01-31,-335,outflow,Store OpEx,14599.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-01,-334,inflow,POS Retail Sales,33525.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-02-01,-334,outflow,Store OpEx,14102.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-02,-333,inflow,POS Retail Sales,25786.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-02-02,-333,outflow,Store OpEx,12642.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-03,-332,inflow,POS Retail Sales,23323.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-02-03,-332,outflow,Store OpEx,14213.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-04,-331,inflow,POS Retail Sales,24076.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-02-04,-331,outflow,Store OpEx,14727.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-05,-330,inflow,POS Retail Sales,26799.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-02-05,-330,outflow,Store OpEx,16299.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-06,-329,inflow,POS Retail Sales,27549.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-02-06,-329,outflow,Store OpEx,13704.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-07,-328,inflow,POS Retail Sales,32783.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-02-07,-328,outflow,Store OpEx,13898.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-08,-327,inflow,POS Retail Sales,34056.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-02-08,-327,outflow,Store OpEx,14069.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-09,-326,inflow,POS Retail Sales,21447.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-02-09,-326,outflow,Store OpEx,14725.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-10,-325,inflow,POS Retail Sales,19547.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-02-10,-325,outflow,Store OpEx,13694.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-10,-325,outflow,Staff Salaries,180000.0,Store Team Payroll,actual,True,Monthly payroll cycle
+2026-02-10,-325,outflow,Supplier Invoice,120000.0,Mahalaxmi FMCG Distributors,actual,True,Monthly distributor settlement
+2026-02-11,-324,inflow,POS Retail Sales,18773.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-02-11,-324,outflow,Store OpEx,13012.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-12,-323,inflow,POS Retail Sales,22059.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-02-12,-323,outflow,Store OpEx,14489.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-13,-322,inflow,POS Retail Sales,28681.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-02-13,-322,outflow,Store OpEx,14265.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-14,-321,inflow,POS Retail Sales,34392.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-02-14,-321,outflow,Store OpEx,14848.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-15,-320,inflow,POS Retail Sales,34417.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-02-15,-320,outflow,Store OpEx,15456.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-16,-319,inflow,POS Retail Sales,22147.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-02-16,-319,outflow,Store OpEx,13053.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-17,-318,inflow,POS Retail Sales,22553.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-02-17,-318,outflow,Store OpEx,14334.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-18,-317,inflow,POS Retail Sales,24379.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-02-18,-317,outflow,Store OpEx,14012.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-19,-316,inflow,POS Retail Sales,26684.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-02-19,-316,outflow,Store OpEx,13753.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-20,-315,inflow,POS Retail Sales,29500.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-02-20,-315,outflow,Store OpEx,14392.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-21,-314,inflow,POS Retail Sales,33120.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-02-21,-314,outflow,Store OpEx,13616.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-22,-313,inflow,POS Retail Sales,32314.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-02-22,-313,outflow,Store OpEx,15959.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-23,-312,inflow,POS Retail Sales,23205.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-02-23,-312,outflow,Store OpEx,14667.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-24,-311,inflow,POS Retail Sales,16729.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-02-24,-311,outflow,Store OpEx,14648.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-25,-310,inflow,POS Retail Sales,23254.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-02-25,-310,outflow,Store OpEx,13518.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-26,-309,inflow,POS Retail Sales,22126.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-02-26,-309,outflow,Store OpEx,14092.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-27,-308,inflow,POS Retail Sales,29837.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-02-27,-308,outflow,Store OpEx,13281.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-02-28,-307,inflow,POS Retail Sales,33406.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-02-28,-307,outflow,Store OpEx,15982.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-01,-306,inflow,POS Retail Sales,35830.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-03-01,-306,outflow,Store OpEx,14261.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-02,-305,inflow,POS Retail Sales,24611.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-03-02,-305,outflow,Store OpEx,12834.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-03,-304,inflow,POS Retail Sales,24010.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-03-03,-304,outflow,Store OpEx,12823.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-04,-303,inflow,POS Retail Sales,26610.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-03-04,-303,outflow,Store OpEx,14043.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-05,-302,inflow,POS Retail Sales,30253.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-03-05,-302,outflow,Store OpEx,14361.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-06,-301,inflow,POS Retail Sales,29291.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-03-06,-301,outflow,Store OpEx,13045.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-07,-300,inflow,POS Retail Sales,34084.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-03-07,-300,outflow,Store OpEx,14995.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-08,-299,inflow,POS Retail Sales,35972.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-03-08,-299,outflow,Store OpEx,13010.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-09,-298,inflow,POS Retail Sales,23681.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-03-09,-298,outflow,Store OpEx,14575.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-10,-297,inflow,POS Retail Sales,23923.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-03-10,-297,outflow,Store OpEx,14649.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-10,-297,outflow,Staff Salaries,180000.0,Store Team Payroll,actual,True,Monthly payroll cycle
+2026-03-10,-297,outflow,Supplier Invoice,120000.0,Mahalaxmi FMCG Distributors,actual,True,Monthly distributor settlement
+2026-03-11,-296,inflow,POS Retail Sales,22513.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-03-11,-296,outflow,Store OpEx,13544.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-12,-295,inflow,POS Retail Sales,21182.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-03-12,-295,outflow,Store OpEx,14280.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-13,-294,inflow,POS Retail Sales,26587.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-03-13,-294,outflow,Store OpEx,16202.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-14,-293,inflow,POS Retail Sales,33332.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-03-14,-293,outflow,Store OpEx,14992.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-15,-292,inflow,POS Retail Sales,30128.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-03-15,-292,outflow,Store OpEx,14231.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-16,-291,inflow,POS Retail Sales,22450.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-03-16,-291,outflow,Store OpEx,14796.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-17,-290,inflow,POS Retail Sales,23848.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-03-17,-290,outflow,Store OpEx,13931.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-18,-289,inflow,POS Retail Sales,20492.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-03-18,-289,outflow,Store OpEx,14475.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-19,-288,inflow,POS Retail Sales,24446.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-03-19,-288,outflow,Store OpEx,14561.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-20,-287,inflow,POS Retail Sales,25771.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-03-20,-287,outflow,Store OpEx,15360.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-21,-286,inflow,POS Retail Sales,34717.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-03-21,-286,outflow,Store OpEx,15353.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-22,-285,inflow,POS Retail Sales,35367.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-03-22,-285,outflow,Store OpEx,15186.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-23,-284,inflow,POS Retail Sales,22577.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-03-23,-284,outflow,Store OpEx,16058.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-24,-283,inflow,POS Retail Sales,21759.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-03-24,-283,outflow,Store OpEx,13691.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-25,-282,inflow,POS Retail Sales,22788.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-03-25,-282,outflow,Store OpEx,15449.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-26,-281,inflow,POS Retail Sales,23816.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-03-26,-281,outflow,Store OpEx,14587.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-27,-280,inflow,POS Retail Sales,29284.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-03-27,-280,outflow,Store OpEx,13796.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-28,-279,inflow,POS Retail Sales,31579.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-03-28,-279,outflow,Store OpEx,14972.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-29,-278,inflow,POS Retail Sales,33609.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-03-29,-278,outflow,Store OpEx,14029.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-30,-277,inflow,POS Retail Sales,23710.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-03-30,-277,outflow,Store OpEx,14590.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-03-31,-276,inflow,POS Retail Sales,19608.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-03-31,-276,outflow,Store OpEx,14465.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-01,-275,inflow,POS Retail Sales,25037.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-04-01,-275,outflow,Store OpEx,12631.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-02,-274,inflow,POS Retail Sales,27347.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-04-02,-274,outflow,Store OpEx,14051.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-03,-273,inflow,POS Retail Sales,29158.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-04-03,-273,outflow,Store OpEx,14780.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-04,-272,inflow,POS Retail Sales,39870.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-04-04,-272,outflow,Store OpEx,14139.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-05,-271,inflow,POS Retail Sales,38037.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-04-05,-271,outflow,Store OpEx,15571.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-06,-270,inflow,POS Retail Sales,20941.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-04-06,-270,outflow,Store OpEx,14375.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-07,-269,inflow,POS Retail Sales,21482.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-04-07,-269,outflow,Store OpEx,16125.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-08,-268,inflow,POS Retail Sales,19400.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-04-08,-268,outflow,Store OpEx,14701.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-09,-267,inflow,POS Retail Sales,23225.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-04-09,-267,outflow,Store OpEx,13999.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-10,-266,inflow,POS Retail Sales,30754.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-04-10,-266,outflow,Store OpEx,14275.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-10,-266,outflow,Staff Salaries,180000.0,Store Team Payroll,actual,True,Monthly payroll cycle
+2026-04-10,-266,outflow,Supplier Invoice,120000.0,Mahalaxmi FMCG Distributors,actual,True,Monthly distributor settlement
+2026-04-11,-265,inflow,POS Retail Sales,38975.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-04-11,-265,outflow,Store OpEx,14268.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-12,-264,inflow,POS Retail Sales,34071.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-04-12,-264,outflow,Store OpEx,14141.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-13,-263,inflow,POS Retail Sales,21062.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-04-13,-263,outflow,Store OpEx,14072.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-14,-262,inflow,POS Retail Sales,21047.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-04-14,-262,outflow,Store OpEx,14165.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-15,-261,inflow,POS Retail Sales,19046.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-04-15,-261,outflow,Store OpEx,15942.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-16,-260,inflow,POS Retail Sales,23562.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-04-16,-260,outflow,Store OpEx,15750.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-17,-259,inflow,POS Retail Sales,25618.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-04-17,-259,outflow,Store OpEx,14561.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-18,-258,inflow,POS Retail Sales,40766.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-04-18,-258,outflow,Store OpEx,13862.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-19,-257,inflow,POS Retail Sales,30870.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-04-19,-257,outflow,Store OpEx,14088.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-20,-256,inflow,POS Retail Sales,23237.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-04-20,-256,outflow,Store OpEx,14672.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-21,-255,inflow,POS Retail Sales,23957.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-04-21,-255,outflow,Store OpEx,13728.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-22,-254,inflow,POS Retail Sales,20035.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-04-22,-254,outflow,Store OpEx,13627.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-23,-253,inflow,POS Retail Sales,26182.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-04-23,-253,outflow,Store OpEx,14536.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-24,-252,inflow,POS Retail Sales,24008.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-04-24,-252,outflow,Store OpEx,14250.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-25,-251,inflow,POS Retail Sales,37713.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-04-25,-251,outflow,Store OpEx,16708.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-26,-250,inflow,POS Retail Sales,34695.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-04-26,-250,outflow,Store OpEx,14901.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-27,-249,inflow,POS Retail Sales,20235.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-04-27,-249,outflow,Store OpEx,13212.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-28,-248,inflow,POS Retail Sales,21797.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-04-28,-248,outflow,Store OpEx,14451.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-29,-247,inflow,POS Retail Sales,24046.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-04-29,-247,outflow,Store OpEx,13586.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-04-30,-246,inflow,POS Retail Sales,21963.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-04-30,-246,outflow,Store OpEx,13355.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-01,-245,inflow,POS Retail Sales,28864.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-05-01,-245,outflow,Store OpEx,14894.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-02,-244,inflow,POS Retail Sales,35401.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-05-02,-244,outflow,Store OpEx,14371.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-03,-243,inflow,POS Retail Sales,38672.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-05-03,-243,outflow,Store OpEx,16053.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-04,-242,inflow,POS Retail Sales,25383.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-05-04,-242,outflow,Store OpEx,14964.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-05,-241,inflow,POS Retail Sales,23688.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-05-05,-241,outflow,Store OpEx,13265.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-06,-240,inflow,POS Retail Sales,21871.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-05-06,-240,outflow,Store OpEx,15491.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-07,-239,inflow,POS Retail Sales,25913.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-05-07,-239,outflow,Store OpEx,14557.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-08,-238,inflow,POS Retail Sales,33725.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-05-08,-238,outflow,Store OpEx,14252.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-09,-237,inflow,POS Retail Sales,36568.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-05-09,-237,outflow,Store OpEx,14980.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-10,-236,inflow,POS Retail Sales,33528.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-05-10,-236,outflow,Store OpEx,16807.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-10,-236,outflow,Staff Salaries,180000.0,Store Team Payroll,actual,True,Monthly payroll cycle
+2026-05-10,-236,outflow,Supplier Invoice,120000.0,Mahalaxmi FMCG Distributors,actual,True,Monthly distributor settlement
+2026-05-11,-235,inflow,POS Retail Sales,25342.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-05-11,-235,outflow,Store OpEx,12683.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-12,-234,inflow,POS Retail Sales,21150.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-05-12,-234,outflow,Store OpEx,14379.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-13,-233,inflow,POS Retail Sales,24578.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-05-13,-233,outflow,Store OpEx,12759.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-14,-232,inflow,POS Retail Sales,20150.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-05-14,-232,outflow,Store OpEx,12283.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-15,-231,inflow,POS Retail Sales,27702.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-05-15,-231,outflow,Store OpEx,14185.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-16,-230,inflow,POS Retail Sales,36201.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-05-16,-230,outflow,Store OpEx,13957.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-17,-229,inflow,POS Retail Sales,31846.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-05-17,-229,outflow,Store OpEx,12685.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-18,-228,inflow,POS Retail Sales,23304.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-05-18,-228,outflow,Store OpEx,14365.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-19,-227,inflow,POS Retail Sales,23736.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-05-19,-227,outflow,Store OpEx,14724.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-20,-226,inflow,POS Retail Sales,22908.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-05-20,-226,outflow,Store OpEx,15322.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-21,-225,inflow,POS Retail Sales,24052.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-05-21,-225,outflow,Store OpEx,13466.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-22,-224,inflow,POS Retail Sales,26993.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-05-22,-224,outflow,Store OpEx,13727.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-23,-223,inflow,POS Retail Sales,31808.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-05-23,-223,outflow,Store OpEx,14837.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-24,-222,inflow,POS Retail Sales,34621.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-05-24,-222,outflow,Store OpEx,14263.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-25,-221,inflow,POS Retail Sales,21508.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-05-25,-221,outflow,Store OpEx,14366.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-26,-220,inflow,POS Retail Sales,25117.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-05-26,-220,outflow,Store OpEx,14009.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-27,-219,inflow,POS Retail Sales,22421.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-05-27,-219,outflow,Store OpEx,13478.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-28,-218,inflow,POS Retail Sales,24258.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-05-28,-218,outflow,Store OpEx,12892.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-29,-217,inflow,POS Retail Sales,27804.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-05-29,-217,outflow,Store OpEx,14341.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-30,-216,inflow,POS Retail Sales,39155.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-05-30,-216,outflow,Store OpEx,15584.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-05-31,-215,inflow,POS Retail Sales,36155.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-05-31,-215,outflow,Store OpEx,13930.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-01,-214,inflow,POS Retail Sales,26825.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-06-01,-214,outflow,Store OpEx,12931.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-02,-213,inflow,POS Retail Sales,25320.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-06-02,-213,outflow,Store OpEx,14370.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-03,-212,inflow,POS Retail Sales,24848.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-06-03,-212,outflow,Store OpEx,15939.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-04,-211,inflow,POS Retail Sales,28429.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-06-04,-211,outflow,Store OpEx,12286.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-05,-210,inflow,POS Retail Sales,32500.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-06-05,-210,outflow,Store OpEx,13896.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-06,-209,inflow,POS Retail Sales,35964.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-06-06,-209,outflow,Store OpEx,15130.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-07,-208,inflow,POS Retail Sales,35119.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-06-07,-208,outflow,Store OpEx,12670.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-08,-207,inflow,POS Retail Sales,20870.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-06-08,-207,outflow,Store OpEx,14747.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-09,-206,inflow,POS Retail Sales,24526.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-06-09,-206,outflow,Store OpEx,15780.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-10,-205,inflow,POS Retail Sales,26747.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-06-10,-205,outflow,Store OpEx,12087.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-10,-205,outflow,Staff Salaries,180000.0,Store Team Payroll,actual,True,Monthly payroll cycle
+2026-06-10,-205,outflow,Supplier Invoice,120000.0,Mahalaxmi FMCG Distributors,actual,True,Monthly distributor settlement
+2026-06-11,-204,inflow,POS Retail Sales,25943.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-06-11,-204,outflow,Store OpEx,12274.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-12,-203,inflow,POS Retail Sales,31134.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-06-12,-203,outflow,Store OpEx,14524.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-13,-202,inflow,POS Retail Sales,34035.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-06-13,-202,outflow,Store OpEx,16597.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-14,-201,inflow,POS Retail Sales,35697.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-06-14,-201,outflow,Store OpEx,12810.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-15,-200,inflow,POS Retail Sales,23565.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-06-15,-200,outflow,Store OpEx,13318.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-16,-199,inflow,POS Retail Sales,22463.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-06-16,-199,outflow,Store OpEx,13531.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-17,-198,inflow,POS Retail Sales,26056.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-06-17,-198,outflow,Store OpEx,12688.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-18,-197,inflow,POS Retail Sales,25216.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-06-18,-197,outflow,Store OpEx,15817.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-19,-196,inflow,POS Retail Sales,26841.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-06-19,-196,outflow,Store OpEx,14483.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-20,-195,inflow,POS Retail Sales,36580.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-06-20,-195,outflow,Store OpEx,14033.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-21,-194,inflow,POS Retail Sales,35826.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-06-21,-194,outflow,Store OpEx,14699.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-22,-193,inflow,POS Retail Sales,21419.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-06-22,-193,outflow,Store OpEx,15687.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-23,-192,inflow,POS Retail Sales,23766.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-06-23,-192,outflow,Store OpEx,13814.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-24,-191,inflow,POS Retail Sales,22521.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-06-24,-191,outflow,Store OpEx,13295.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-25,-190,inflow,POS Retail Sales,26947.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-06-25,-190,outflow,Store OpEx,13955.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-26,-189,inflow,POS Retail Sales,29256.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-06-26,-189,outflow,Store OpEx,14108.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-27,-188,inflow,POS Retail Sales,37454.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-06-27,-188,outflow,Store OpEx,14578.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-28,-187,inflow,POS Retail Sales,36156.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-06-28,-187,outflow,Store OpEx,14433.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-29,-186,inflow,POS Retail Sales,24693.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-06-29,-186,outflow,Store OpEx,14652.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-06-30,-185,inflow,POS Retail Sales,22210.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-06-30,-185,outflow,Store OpEx,13156.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-01,-184,inflow,POS Retail Sales,24908.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-07-01,-184,outflow,Store OpEx,13336.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-02,-183,inflow,POS Retail Sales,26024.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-07-02,-183,outflow,Store OpEx,14917.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-03,-182,inflow,POS Retail Sales,31868.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-07-03,-182,outflow,Store OpEx,15775.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-04,-181,inflow,POS Retail Sales,44951.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-07-04,-181,outflow,Store OpEx,14711.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-05,-180,inflow,POS Retail Sales,36305.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-07-05,-180,outflow,Store OpEx,14245.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-06,-179,inflow,POS Retail Sales,23145.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-07-06,-179,outflow,Store OpEx,12599.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-07,-178,inflow,POS Retail Sales,22047.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-07-07,-178,outflow,Store OpEx,14245.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-08,-177,inflow,POS Retail Sales,23006.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-07-08,-177,outflow,Store OpEx,13310.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-09,-176,inflow,POS Retail Sales,23539.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-07-09,-176,outflow,Store OpEx,15791.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-10,-175,inflow,POS Retail Sales,28341.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-07-10,-175,outflow,Store OpEx,13495.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-10,-175,outflow,Staff Salaries,180000.0,Store Team Payroll,actual,True,Monthly payroll cycle
+2026-07-10,-175,outflow,Supplier Invoice,120000.0,Mahalaxmi FMCG Distributors,actual,True,Monthly distributor settlement
+2026-07-11,-174,inflow,POS Retail Sales,35928.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-07-11,-174,outflow,Store OpEx,15595.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-12,-173,inflow,POS Retail Sales,33793.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-07-12,-173,outflow,Store OpEx,15065.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-13,-172,inflow,POS Retail Sales,24672.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-07-13,-172,outflow,Store OpEx,14725.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-14,-171,inflow,POS Retail Sales,25096.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-07-14,-171,outflow,Store OpEx,13450.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-15,-170,inflow,POS Retail Sales,25956.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-07-15,-170,outflow,Store OpEx,13287.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-16,-169,inflow,POS Retail Sales,24278.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-07-16,-169,outflow,Store OpEx,15230.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-17,-168,inflow,POS Retail Sales,30209.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-07-17,-168,outflow,Store OpEx,14285.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-18,-167,inflow,POS Retail Sales,34582.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-07-18,-167,outflow,Store OpEx,15222.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-19,-166,inflow,POS Retail Sales,34013.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-07-19,-166,outflow,Store OpEx,13729.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-20,-165,inflow,POS Retail Sales,22277.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-07-20,-165,outflow,Store OpEx,14247.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-21,-164,inflow,POS Retail Sales,18837.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-07-21,-164,outflow,Store OpEx,14315.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-22,-163,inflow,POS Retail Sales,24313.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-07-22,-163,outflow,Store OpEx,13485.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-23,-162,inflow,POS Retail Sales,26945.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-07-23,-162,outflow,Store OpEx,14675.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-24,-161,inflow,POS Retail Sales,27737.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-07-24,-161,outflow,Store OpEx,13646.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-25,-160,inflow,POS Retail Sales,38106.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-07-25,-160,outflow,Store OpEx,13248.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-26,-159,inflow,POS Retail Sales,34671.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-07-26,-159,outflow,Store OpEx,14008.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-27,-158,inflow,POS Retail Sales,23650.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-07-27,-158,outflow,Store OpEx,14214.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-28,-157,inflow,POS Retail Sales,22800.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-07-28,-157,outflow,Store OpEx,15051.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-29,-156,inflow,POS Retail Sales,24493.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-07-29,-156,outflow,Store OpEx,13741.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-30,-155,inflow,POS Retail Sales,22986.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-07-30,-155,outflow,Store OpEx,14780.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-07-31,-154,inflow,POS Retail Sales,29879.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-07-31,-154,outflow,Store OpEx,15661.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-01,-153,inflow,POS Retail Sales,40074.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-08-01,-153,outflow,Store OpEx,14713.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-02,-152,inflow,POS Retail Sales,39533.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-08-02,-152,outflow,Store OpEx,14524.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-03,-151,inflow,POS Retail Sales,26457.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-08-03,-151,outflow,Store OpEx,12384.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-04,-150,inflow,POS Retail Sales,27035.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-08-04,-150,outflow,Store OpEx,14593.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-05,-149,inflow,POS Retail Sales,29101.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-08-05,-149,outflow,Store OpEx,16177.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-06,-148,inflow,POS Retail Sales,24678.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-08-06,-148,outflow,Store OpEx,14060.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-07,-147,inflow,POS Retail Sales,29045.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-08-07,-147,outflow,Store OpEx,16128.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-08,-146,inflow,POS Retail Sales,33993.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-08-08,-146,outflow,Store OpEx,15149.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-09,-145,inflow,POS Retail Sales,32866.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-08-09,-145,outflow,Store OpEx,12155.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-10,-144,inflow,POS Retail Sales,20050.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-08-10,-144,outflow,Store OpEx,12700.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-10,-144,outflow,Staff Salaries,180000.0,Store Team Payroll,actual,True,Monthly payroll cycle
+2026-08-10,-144,outflow,Supplier Invoice,120000.0,Mahalaxmi FMCG Distributors,actual,True,Monthly distributor settlement
+2026-08-11,-143,inflow,POS Retail Sales,24815.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-08-11,-143,outflow,Store OpEx,13148.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-12,-142,inflow,POS Retail Sales,23840.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-08-12,-142,outflow,Store OpEx,12935.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-13,-141,inflow,POS Retail Sales,26439.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-08-13,-141,outflow,Store OpEx,13047.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-14,-140,inflow,POS Retail Sales,31499.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-08-14,-140,outflow,Store OpEx,13340.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-15,-139,inflow,POS Retail Sales,35860.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-08-15,-139,outflow,Store OpEx,14805.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-16,-138,inflow,POS Retail Sales,35680.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-08-16,-138,outflow,Store OpEx,15960.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-17,-137,inflow,POS Retail Sales,23985.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-08-17,-137,outflow,Store OpEx,12866.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-18,-136,inflow,POS Retail Sales,21961.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-08-18,-136,outflow,Store OpEx,13428.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-19,-135,inflow,POS Retail Sales,25637.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-08-19,-135,outflow,Store OpEx,14405.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-20,-134,inflow,POS Retail Sales,25211.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-08-20,-134,outflow,Store OpEx,14920.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-21,-133,inflow,POS Retail Sales,28276.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-08-21,-133,outflow,Store OpEx,14154.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-22,-132,inflow,POS Retail Sales,37690.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-08-22,-132,outflow,Store OpEx,16140.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-23,-131,inflow,POS Retail Sales,35580.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-08-23,-131,outflow,Store OpEx,14274.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-24,-130,inflow,POS Retail Sales,21967.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-08-24,-130,outflow,Store OpEx,14665.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-25,-129,inflow,POS Retail Sales,21990.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-08-25,-129,outflow,Store OpEx,14299.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-26,-128,inflow,POS Retail Sales,20993.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-08-26,-128,outflow,Store OpEx,15031.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-27,-127,inflow,POS Retail Sales,23116.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-08-27,-127,outflow,Store OpEx,13356.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-28,-126,inflow,POS Retail Sales,31233.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-08-28,-126,outflow,Store OpEx,13015.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-29,-125,inflow,POS Retail Sales,37349.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-08-29,-125,outflow,Store OpEx,14759.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-30,-124,inflow,POS Retail Sales,34082.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-08-30,-124,outflow,Store OpEx,15883.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-08-31,-123,inflow,POS Retail Sales,26629.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-08-31,-123,outflow,Store OpEx,12140.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-01,-122,inflow,POS Retail Sales,23293.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-09-01,-122,outflow,Store OpEx,14740.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-02,-121,inflow,POS Retail Sales,25093.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-09-02,-121,outflow,Store OpEx,13671.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-03,-120,inflow,POS Retail Sales,28905.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-09-03,-120,outflow,Store OpEx,14751.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-04,-119,inflow,POS Retail Sales,32556.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-09-04,-119,outflow,Store OpEx,14373.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-05,-118,inflow,POS Retail Sales,40736.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-09-05,-118,outflow,Store OpEx,15916.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-06,-117,inflow,POS Retail Sales,35110.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-09-06,-117,outflow,Store OpEx,14930.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-07,-116,inflow,POS Retail Sales,23091.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-09-07,-116,outflow,Store OpEx,14114.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-08,-115,inflow,POS Retail Sales,22902.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-09-08,-115,outflow,Store OpEx,13818.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-09,-114,inflow,POS Retail Sales,22757.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-09-09,-114,outflow,Store OpEx,14797.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-10,-113,inflow,POS Retail Sales,28232.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-09-10,-113,outflow,Store OpEx,14325.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-10,-113,outflow,Staff Salaries,180000.0,Store Team Payroll,actual,True,Monthly payroll cycle
+2026-09-10,-113,outflow,Supplier Invoice,120000.0,Mahalaxmi FMCG Distributors,actual,True,Monthly distributor settlement
+2026-09-11,-112,inflow,POS Retail Sales,30845.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-09-11,-112,outflow,Store OpEx,15079.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-12,-111,inflow,POS Retail Sales,39417.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-09-12,-111,outflow,Store OpEx,14976.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-13,-110,inflow,POS Retail Sales,36505.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-09-13,-110,outflow,Store OpEx,15428.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-14,-109,inflow,POS Retail Sales,24218.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-09-14,-109,outflow,Store OpEx,13088.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-15,-108,inflow,POS Retail Sales,23326.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-09-15,-108,outflow,Store OpEx,12179.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-16,-107,inflow,POS Retail Sales,24654.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-09-16,-107,outflow,Store OpEx,14433.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-17,-106,inflow,POS Retail Sales,27998.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-09-17,-106,outflow,Store OpEx,14238.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-18,-105,inflow,POS Retail Sales,31297.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-09-18,-105,outflow,Store OpEx,14282.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-19,-104,inflow,POS Retail Sales,36032.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-09-19,-104,outflow,Store OpEx,13347.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-20,-103,inflow,POS Retail Sales,34500.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-09-20,-103,outflow,Store OpEx,13309.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-21,-102,inflow,POS Retail Sales,25316.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-09-21,-102,outflow,Store OpEx,13816.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-22,-101,inflow,POS Retail Sales,24389.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-09-22,-101,outflow,Store OpEx,14042.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-23,-100,inflow,POS Retail Sales,26627.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-09-23,-100,outflow,Store OpEx,15047.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-24,-99,inflow,POS Retail Sales,24699.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-09-24,-99,outflow,Store OpEx,13833.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-25,-98,inflow,POS Retail Sales,28767.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-09-25,-98,outflow,Store OpEx,12743.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-26,-97,inflow,POS Retail Sales,39217.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-09-26,-97,outflow,Store OpEx,15817.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-27,-96,inflow,POS Retail Sales,36355.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-09-27,-96,outflow,Store OpEx,14138.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-28,-95,inflow,POS Retail Sales,26220.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-09-28,-95,outflow,Store OpEx,11785.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-29,-94,inflow,POS Retail Sales,23760.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-09-29,-94,outflow,Store OpEx,14109.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-09-30,-93,inflow,POS Retail Sales,23804.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-09-30,-93,outflow,Store OpEx,15362.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-01,-92,inflow,POS Retail Sales,37783.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-10-01,-92,outflow,Store OpEx,13846.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-02,-91,inflow,POS Retail Sales,41266.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-10-02,-91,outflow,Store OpEx,13914.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-03,-90,inflow,POS Retail Sales,52032.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-10-03,-90,outflow,Store OpEx,13445.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-04,-89,inflow,POS Retail Sales,53160.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-10-04,-89,outflow,Store OpEx,15584.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-05,-88,inflow,POS Retail Sales,35237.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-10-05,-88,outflow,Store OpEx,12973.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-06,-87,inflow,POS Retail Sales,32909.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-10-06,-87,outflow,Store OpEx,15854.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-07,-86,inflow,POS Retail Sales,31233.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-10-07,-86,outflow,Store OpEx,13181.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-08,-85,inflow,POS Retail Sales,30723.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-10-08,-85,outflow,Store OpEx,14492.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-09,-84,inflow,POS Retail Sales,35465.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-10-09,-84,outflow,Store OpEx,14250.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-10,-83,inflow,POS Retail Sales,49398.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-10-10,-83,outflow,Store OpEx,13257.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-10,-83,outflow,Staff Salaries,180000.0,Store Team Payroll,actual,True,Monthly payroll cycle
+2026-10-10,-83,outflow,Supplier Invoice,120000.0,Mahalaxmi FMCG Distributors,actual,True,Monthly distributor settlement
+2026-10-11,-82,inflow,POS Retail Sales,49008.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-10-11,-82,outflow,Store OpEx,16095.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-12,-81,inflow,POS Retail Sales,28053.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-10-12,-81,outflow,Store OpEx,12670.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-13,-80,inflow,POS Retail Sales,28751.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-10-13,-80,outflow,Store OpEx,12993.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-14,-79,inflow,POS Retail Sales,30522.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-10-14,-79,outflow,Store OpEx,11588.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-15,-78,inflow,POS Retail Sales,31978.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-10-15,-78,outflow,Store OpEx,15807.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-16,-77,inflow,POS Retail Sales,35222.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-10-16,-77,outflow,Store OpEx,14024.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-17,-76,inflow,POS Retail Sales,44915.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-10-17,-76,outflow,Store OpEx,15294.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-18,-75,inflow,POS Retail Sales,45143.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-10-18,-75,outflow,Store OpEx,16451.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-19,-74,inflow,POS Retail Sales,30753.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-10-19,-74,outflow,Store OpEx,13659.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-20,-73,inflow,POS Retail Sales,30349.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-10-20,-73,outflow,Store OpEx,13492.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-21,-72,inflow,POS Retail Sales,28689.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-10-21,-72,outflow,Store OpEx,14327.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-22,-71,inflow,POS Retail Sales,32183.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-10-22,-71,outflow,Store OpEx,14252.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-23,-70,inflow,POS Retail Sales,38031.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-10-23,-70,outflow,Store OpEx,13798.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-24,-69,inflow,POS Retail Sales,48514.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-10-24,-69,outflow,Store OpEx,16339.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-25,-68,inflow,POS Retail Sales,43706.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-10-25,-68,outflow,Store OpEx,16258.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-26,-67,inflow,POS Retail Sales,30044.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-10-26,-67,outflow,Store OpEx,13285.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-27,-66,inflow,POS Retail Sales,33825.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-10-27,-66,outflow,Store OpEx,14120.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-28,-65,inflow,POS Retail Sales,33670.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-10-28,-65,outflow,Store OpEx,14817.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-29,-64,inflow,POS Retail Sales,29580.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-10-29,-64,outflow,Store OpEx,14209.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-30,-63,inflow,POS Retail Sales,36534.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-10-30,-63,outflow,Store OpEx,13008.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-10-31,-62,inflow,POS Retail Sales,44724.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-10-31,-62,outflow,Store OpEx,14785.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-01,-61,inflow,POS Retail Sales,52416.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-11-01,-61,outflow,Store OpEx,14978.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-02,-60,inflow,POS Retail Sales,33701.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-11-02,-60,outflow,Store OpEx,13254.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-03,-59,inflow,POS Retail Sales,31323.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-11-03,-59,outflow,Store OpEx,13445.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-04,-58,inflow,POS Retail Sales,33204.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-11-04,-58,outflow,Store OpEx,13847.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-05,-57,inflow,POS Retail Sales,36598.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-11-05,-57,outflow,Store OpEx,13243.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-06,-56,inflow,POS Retail Sales,37185.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-11-06,-56,outflow,Store OpEx,13561.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-07,-55,inflow,POS Retail Sales,48063.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-11-07,-55,outflow,Store OpEx,15170.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-08,-54,inflow,POS Retail Sales,46323.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-11-08,-54,outflow,Store OpEx,15056.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-09,-53,inflow,POS Retail Sales,27709.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-11-09,-53,outflow,Store OpEx,13653.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-10,-52,inflow,POS Retail Sales,30149.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-11-10,-52,outflow,Store OpEx,14582.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-10,-52,outflow,Staff Salaries,180000.0,Store Team Payroll,actual,True,Monthly payroll cycle
+2026-11-10,-52,outflow,Supplier Invoice,120000.0,Mahalaxmi FMCG Distributors,actual,True,Monthly distributor settlement
+2026-11-11,-51,inflow,POS Retail Sales,28533.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-11-11,-51,outflow,Store OpEx,14191.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-12,-50,inflow,POS Retail Sales,34993.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-11-12,-50,outflow,Store OpEx,13924.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-13,-49,inflow,POS Retail Sales,37556.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-11-13,-49,outflow,Store OpEx,14711.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-14,-48,inflow,POS Retail Sales,48674.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-11-14,-48,outflow,Store OpEx,15329.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-15,-47,inflow,POS Retail Sales,46284.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-11-15,-47,outflow,Store OpEx,14752.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-16,-46,inflow,POS Retail Sales,29375.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-11-16,-46,outflow,Store OpEx,13851.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-17,-45,inflow,POS Retail Sales,32004.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-11-17,-45,outflow,Store OpEx,13779.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-18,-44,inflow,POS Retail Sales,31209.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-11-18,-44,outflow,Store OpEx,13573.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-19,-43,inflow,POS Retail Sales,34346.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-11-19,-43,outflow,Store OpEx,13282.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-20,-42,inflow,POS Retail Sales,39490.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-11-20,-42,outflow,Store OpEx,13393.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-20,-42,outflow,Emergency Repair,86500.0,CoolTech Refrigeration,actual,False,Chiller compressor emergency replacement
+2026-11-21,-41,inflow,POS Retail Sales,46483.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-11-21,-41,outflow,Store OpEx,14884.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-22,-40,inflow,POS Retail Sales,46539.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-11-22,-40,outflow,Store OpEx,14890.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-23,-39,inflow,POS Retail Sales,32797.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-11-23,-39,outflow,Store OpEx,13621.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-24,-38,inflow,POS Retail Sales,30643.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-11-24,-38,outflow,Store OpEx,13108.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-25,-37,inflow,POS Retail Sales,33882.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-11-25,-37,outflow,Store OpEx,14641.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-26,-36,inflow,POS Retail Sales,34002.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-11-26,-36,outflow,Store OpEx,14272.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-27,-35,inflow,POS Retail Sales,36560.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-11-27,-35,outflow,Store OpEx,13972.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-28,-34,inflow,POS Retail Sales,49449.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-11-28,-34,outflow,Store OpEx,14670.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-29,-33,inflow,POS Retail Sales,46679.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-11-29,-33,outflow,Store OpEx,13315.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-11-30,-32,inflow,POS Retail Sales,31311.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-11-30,-32,outflow,Store OpEx,13356.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-01,-31,inflow,POS Retail Sales,27800.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-12-01,-31,outflow,Store OpEx,13826.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-02,-30,inflow,POS Retail Sales,28173.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-12-02,-30,outflow,Store OpEx,14704.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-03,-29,inflow,POS Retail Sales,34464.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-12-03,-29,outflow,Store OpEx,14043.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-04,-28,inflow,POS Retail Sales,36063.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-12-04,-28,outflow,Store OpEx,13385.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-05,-27,inflow,POS Retail Sales,48117.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-12-05,-27,outflow,Store OpEx,12385.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-06,-26,inflow,POS Retail Sales,41670.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-12-06,-26,outflow,Store OpEx,15238.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-07,-25,inflow,POS Retail Sales,27015.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-12-07,-25,outflow,Store OpEx,13543.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-08,-24,inflow,POS Retail Sales,26976.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-12-08,-24,outflow,Store OpEx,14306.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-09,-23,inflow,POS Retail Sales,30199.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-12-09,-23,outflow,Store OpEx,14057.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-10,-22,inflow,POS Retail Sales,28256.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-12-10,-22,outflow,Store OpEx,13656.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-10,-22,outflow,Staff Salaries,180000.0,Store Team Payroll,actual,True,Monthly payroll cycle
+2026-12-10,-22,outflow,Supplier Invoice,120000.0,Mahalaxmi FMCG Distributors,actual,True,Monthly distributor settlement
+2026-12-11,-21,inflow,POS Retail Sales,34234.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-12-11,-21,outflow,Store OpEx,15761.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-12,-20,inflow,POS Retail Sales,42768.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-12-12,-20,outflow,Store OpEx,13688.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-13,-19,inflow,POS Retail Sales,39913.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-12-13,-19,outflow,Store OpEx,12615.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-13,-19,outflow,Unusual Freight Charge,64200.0,Express Cargo Pune,actual,False,Spike: 4.5x normal freight invoice — verify duplicate
+2026-12-14,-18,inflow,POS Retail Sales,28259.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-12-14,-18,outflow,Store OpEx,12720.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-15,-17,inflow,POS Retail Sales,24515.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-12-15,-17,outflow,Store OpEx,12095.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-16,-16,inflow,POS Retail Sales,26308.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-12-16,-16,outflow,Store OpEx,14580.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-17,-15,inflow,POS Retail Sales,27233.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-12-17,-15,outflow,Store OpEx,12432.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-18,-14,inflow,POS Retail Sales,34337.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-12-18,-14,outflow,Store OpEx,13959.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-19,-13,inflow,POS Retail Sales,44263.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-12-19,-13,outflow,Store OpEx,15392.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-20,-12,inflow,POS Retail Sales,41598.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-12-20,-12,outflow,Store OpEx,13374.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-21,-11,inflow,POS Retail Sales,27532.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-12-21,-11,outflow,Store OpEx,14488.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-22,-10,inflow,POS Retail Sales,25772.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-12-22,-10,outflow,Store OpEx,12607.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-23,-9,inflow,POS Retail Sales,30397.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-12-23,-9,outflow,Store OpEx,13646.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-24,-8,inflow,POS Retail Sales,28952.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-12-24,-8,outflow,Store OpEx,14109.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-24,-8,inflow,Bulk Corporate Order,142000.0,Infotech Campus Pantry,actual,False,One-off festive hamper bulk order
+2026-12-25,-7,inflow,POS Retail Sales,35981.0,Walk-in & UPI Counter,actual,False,Fri counter settlement
+2026-12-25,-7,outflow,Store OpEx,14533.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-26,-6,inflow,POS Retail Sales,43026.0,Walk-in & UPI Counter,actual,False,Sat counter settlement
+2026-12-26,-6,outflow,Store OpEx,15336.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-27,-5,inflow,POS Retail Sales,45613.0,Walk-in & UPI Counter,actual,False,Sun counter settlement
+2026-12-27,-5,outflow,Store OpEx,15925.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-28,-4,inflow,POS Retail Sales,29056.0,Walk-in & UPI Counter,actual,False,Mon counter settlement
+2026-12-28,-4,outflow,Store OpEx,12947.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-29,-3,inflow,POS Retail Sales,33662.0,Walk-in & UPI Counter,actual,False,Tue counter settlement
+2026-12-29,-3,outflow,Store OpEx,12834.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-30,-2,inflow,POS Retail Sales,27834.0,Walk-in & UPI Counter,actual,False,Wed counter settlement
+2026-12-30,-2,outflow,Store OpEx,13375.0,Local Utilities & Freight,actual,False,Daily operating expense
+2026-12-31,-1,inflow,POS Retail Sales,32713.0,Walk-in & UPI Counter,actual,False,Thu counter settlement
+2026-12-31,-1,outflow,Store OpEx,14493.0,Local Utilities & Freight,actual,False,Daily operating expense
+2027-01-11,10,outflow,Staff Salaries,180000.0,Store Team Payroll,scheduled,True,Monthly salaries due
+2027-01-11,10,outflow,Supplier Invoice,120000.0,Mahalaxmi FMCG Distributors,scheduled,True,Distributor credit invoice due
+2027-01-21,20,inflow,Customer Receivable,100000.0,Baner Caterers (Credit Ledger),scheduled,True,Credit invoice settlement
+2027-02-10,40,outflow,Staff Salaries,180000.0,Store Team Payroll,scheduled,True,Month 2 payroll
+2027-02-10,40,outflow,Supplier Invoice,120000.0,Mahalaxmi FMCG Distributors,scheduled,True,Month 2 distributor due
+2027-02-20,50,inflow,Customer Receivable,115000.0,Baner Caterers (Credit Ledger),scheduled,True,Month 2 receivable
+2027-03-12,70,outflow,Staff Salaries,180000.0,Store Team Payroll,scheduled,True,Month 3 payroll
+2027-03-12,70,outflow,Supplier Invoice,125000.0,Mahalaxmi FMCG Distributors,scheduled,True,Month 3 distributor due
+2027-03-22,80,inflow,Customer Receivable,125000.0,Pashan Mart Wholesale,scheduled,True,Month 3 receivable
