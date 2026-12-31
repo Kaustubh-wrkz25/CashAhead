@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "https://cashahead-api.onrender.com/api/" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
